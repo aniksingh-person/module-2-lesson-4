@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>My food menu</title>
+        <style>
+            body{
+                font-family: Arial, Helvetica, sans-serif;
+                background-color: burlywood;
+                padding: 30px;
+                text-align: center;
+            }
+            h1{
+                color:cornflowerblue;
+            }
+            h1+p{
+                background-color: darkkhaki;
+                padding: 10px 20px;
+                border-radius: 8px;
+                color: deeppink;
+                display: inline-block;
+                
+            }
+            ul{
+                padding: 0;
+                margin-top: 20px;
+
+            }
+            ul>li{
+                list-style: none;
+                font-size: 18px;
+                font-weight: bold;
+                color: darkgrey;
+                padding: 10px 20px;
+                margin: 6px auto;
+                width: 260px;
+                background: pink;
+                border-radius: 8px;
+            }
+            ul li:nth-child(3){
+            background-color: rgb(255, 255, 255);
+            color: rgb(255, 0, 0);
+            }
+            .desc{
+                color: rgb(55, 15, 198);
+                margin-top: 20px;
+                font-size: 15px;
+                max-width: 400px;
+                margin-left: auto;
+                margin-right: auto;
+
+            }
+            .desc::first-letter{
+                font-size: 200%;
+                color: rgba(128, 255, 0, 0.995);
+                font-weight: bold;
+
+            }
+            .links{
+                margin-top: 25px;
+
+            }
+            a{
+                color: rgb(252, 47, 255);
+                text-decoration: none;
+                font-size: 15px;
+                margin: 0 12px;
+                padding: 8px 18px;
+                border: 2px solid green;
+                border-radius: 8px;
+            }
+            a:hover{
+                background: green;
+                color: aliceblue;
+            }
+        </style>
+    </head>
+    <body>
+<h1>
+    My Food Menu
+</h1>
+<p>Pick your favourite dish and dig in</p>
+   
+<ul>
+    <li>Steak</li>
+    <li>Juice</li>
+    <li>Gordan Ramsey special</li>
+    <li>Turkey</li>
+    <li>5 star wigu</li>
+</ul>
+<p class="desc"> Every single dish on the menu is made by care and love by our chefs.Try and find your favourite</p>
+<div class="links">
+    <a href="#">Order now</a>
+    <a href="#">See more</a>
+</div>
+    </body>
+</html>
